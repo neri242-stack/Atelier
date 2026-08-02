@@ -1,0 +1,16 @@
+{
+  "name": "Atelier — Bibliothèque visuelle",
+  "short_name": "Atelier",
+  "description": "Bibliothèque de références, objets, études, couleurs et notes pour le dessin.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1A1720",
+  "theme_color": "#1A1720",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
